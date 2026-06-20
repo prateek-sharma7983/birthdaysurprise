@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Muski</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="newyear2.css">
+</head>
+<body>
+
+<!-- <audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_3b2c8b9e3f.mp3" type="audio/mpeg">
+</audio> -->
+<audio id="bgMusic" loop autoplay>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="bg-orb orb-one"></div>
+<div class="bg-orb orb-two"></div>
+<div class="bg-orb orb-three"></div>
+<div id="pageEffects" aria-hidden="true"></div>
+<div id="pageBursts" aria-hidden="true"></div>
+<div id="cakeCinematic" class="cake-cinematic hidden" aria-hidden="true">
+  <div class="cinematic-flash"></div>
+  <div class="cinematic-inner">
+    <div id="wishSequence" class="wish-sequence">
+      <p class="wish-sequence-text">✨ Make A Wish... ✨</p>
+    </div>
+
+    <div id="birthdayMessage" class="birthday-message">
+      <div class="glass-card birthday-message-card">
+        <h2>🎂 HAPPY BIRTHDAY MUSKI 🎂</h2>
+        <p>🌹 May Your Life Always Bloom Like These Roses 🌹</p>
+        <p>✨ Keep Smiling Always ✨</p>
+      </div>
+    </div>
+
+    <div id="grandFinaleOverlay" class="grand-finale-overlay">
+      <div class="grand-finale-copy">
+        <h2>🎂 HAPPY BIRTHDAY MUSKI 🎂</h2>
+        <h3>🌹 May Your Life Always Bloom Like These Roses 🌹</h3>
+        <p>✨ Keep Smiling Always ✨</p>
+      </div>
+      <div class="balloon-field" aria-hidden="true">
+        <span class="balloon balloon-one"></span>
+        <span class="balloon balloon-two"></span>
+        <span class="balloon balloon-three"></span>
+        <span class="balloon balloon-four"></span>
+        <span class="balloon balloon-five"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="page1" class="page intro-page">
+  <div class="intro-card glass-card">
+    <span class="eyebrow">Premium Birthday Entry</span>
+    <h1>🎁 Click For A Beautiful Birthday Surprise 🎁</h1>
+    <p>One more magical page is waiting with memories, sparkles, and a glowing celebration.</p>
+    <button onclick="startSurprise()">Enter The Birthday Page</button>
+  </div>
+</section>
+
+<main id="page2" class="page hidden">
+  <section class="hero-card glass-card reveal">
+    <span class="eyebrow">Birthday Event</span>
+    <h1 class="title">🎂 Happy Birthday Muski 🎂</h1>
+    <p class="subtitle">A soft pink, rose-gold, and fairy-light celebration for someone truly amazing.</p>
+  </section>
+
+  <section class="spotlight-grid reveal">
+    <div class="video-box glass-card">
+      <div class="media-shell">
+        <video autoplay muted loop playsinline poster="rose.jpg">
+          <source src="video.mp4" type="video/mp4">
+        </video>
+        <img src="rose.jpg" alt="Rose background" class="video-fallback">
+        <div class="media-overlay">
+          <span>Luxury Birthday Moments</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="note-text glass-card">
+      <span class="eyebrow">Birthday Note</span>
+      <p>🎂 Dear Muski 🎂</p>
+      <p>You are a wonderful person and an amazing friend.</p>
+      <p>May your life always be filled with happiness, success, laughter and beautiful memories.</p>
+      <p>May every dream you see come true.</p>
+      <p>May every year bring new opportunities and endless reasons to smile.</p>
+      <p>Keep smiling. Keep shining. Keep being the amazing person you are.</p>
+      <p>Thank you for being such a special friend. ✨ Happy Birthday Once Again ✨</p>
+    </div>
+  </section>
+
+  <section class="gallery-section reveal">
+    <div class="section-head">
+      <span class="eyebrow">Floating Gallery</span>
+      <h2>Beautiful Memories</h2>
+    </div>
+    <div class="photo-grid">
+      <img src="lalli.jpg" alt="Gallery photo 1">
+      <img src="lalli2.jpg" alt="Gallery photo 2">
+      <img src="lalli3.jpg" alt="Gallery photo 3">
+      <img src="lalli4.jpg" alt="Gallery photo 4">
+      <img src="lalli5.jpg" alt="Gallery photo 5">
+    </div>
+  </section>
+
+  <section class="cake-section glass-card reveal">
+    <div class="section-head">
+      <span class="eyebrow">Make A Wish</span>
+      <h2>Click The Cake To Blow The Candles</h2>
+    </div>
+
+    <div id="cakeScene" class="cake-scene" role="button" tabindex="0" aria-label="Blow the candles">
+      <div class="cake-glow"></div>
+      <div class="cake">
+        <div class="candles">
+          <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+          <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+          <div class="candle"><span class="flame"></span><span class="smoke"></span></div>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-icing"></div>
+      </div>
+    </div>
+
+    <p id="wishPrompt" class="wish-prompt">Tap the cake and make your wish ✨</p>
+  </section>
+
+  <section class="wish-wall reveal">
+    <div class="section-head">
+      <span class="eyebrow">Special Wish Wall</span>
+      <h2>Birthday Blessings Floating Your Way</h2>
+    </div>
+    <div class="wish-cards">
+      <article class="wish-card glass-card">💖 Happiness</article>
+      <article class="wish-card glass-card">🌟 Success</article>
+      <article class="wish-card glass-card">🎂 Good Health</article>
+      <article class="wish-card glass-card">🎁 Beautiful Memories</article>
+      <article class="wish-card glass-card">🌹 Endless Smiles</article>
+      <article class="wish-card glass-card">✨ Bright Future</article>
+    </div>
+  </section>
+
+  <section class="wish-box glass-card reveal">
+    <span class="eyebrow">Thank You Note</span>
+    <h2>💖 I Hope You Liked The Surprise 💖</h2>
+    <p>Thank you for taking the time to view this little birthday surprise.</p>
+    <p>I hope it brought a smile to your face and made your special day a little more memorable.</p>
+    <p>Your happiness today is what matters the most.</p>
+    <p>🎂 Happy Birthday Once Again 🎂</p>
+    <button id="sendWish">💌 Say Thank You</button>
+  </section>
+
+  <section class="finale-section glass-card reveal">
+    <span class="eyebrow">Grand Finale</span>
+    <h2>🎂 HAPPY BIRTHDAY MUSKI 🎂</h2>
+    <p>Keep Smiling Always ❤️</p>
+  </section>
+</main>
+
+<div id="thankYouModal" class="thank-you-modal hidden" aria-hidden="true">
+  <div class="thank-you-backdrop"></div>
+  <div class="thank-you-dialog glass-card">
+    <span class="eyebrow">Message Received</span>
+    <h2>✨ Thank You Received ✨</h2>
+    <p>Your smile is the best gift in return. 🎂💖</p>
+    <button id="closeThankYou">Close</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="newyear2.js"></script>
+</body>
+</html>

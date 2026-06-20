@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Muski</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="newyear.css">
+</head>
+<body>
+
+<!-- <audio id="bgMusic" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2023/09/06/audio_5f83b60e3c.mp3" type="audio/mpeg">
+</audio> -->
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="bg-orb orb-one"></div>
+<div class="bg-orb orb-two"></div>
+<div class="bg-orb orb-three"></div>
+
+<div id="ambientEffects" aria-hidden="true"></div>
+
+<section id="heartScreen" class="screen-shell">
+  <div class="welcome-card glass-card">
+    <span class="eyebrow">Luxury Birthday Reveal</span>
+    <h1>🎁 A Special Surprise Is Waiting For You 🎁</h1>
+    <p>Tap the glowing gift box and let the celebration begin.</p>
+
+    <div id="giftBox" class="gift-box" onclick="startMagic()" role="button" tabindex="0" aria-label="Open birthday surprise">
+      <div class="gift-lid"></div>
+      <div class="gift-box-body"></div>
+      <div class="gift-ribbon-vertical"></div>
+      <div class="gift-ribbon-horizontal"></div>
+      <div class="gift-glow"></div>
+    </div>
+
+    <p class="tap-hint">Soft music, petals, fireworks, and hearts are waiting inside.</p>
+  </div>
+</section>
+
+<div id="celebrationBurst" aria-hidden="true"></div>
+<div id="heartRain" aria-hidden="true"></div>
+
+<main id="mainPage">
+  <section class="hero-section">
+    <div class="hero-copy glass-card">
+      <span class="eyebrow">Birthday Premiere</span>
+      <h2>🎂 Happy Birthday Muski 🎂</h2>
+      <p>A dreamy little celebration built just for you with memories, music, and a little magic in every corner.</p>
+    </div>
+
+    <div class="slider-card glass-card">
+      <div class="slider">
+        <button class="nav prev" onclick="prevSlide()" aria-label="Previous photo">❮</button>
+
+        <div class="slides-frame">
+          <img src="lalli.jpg" class="slide active" alt="Birthday memory 1">
+          <img src="lalli2.jpg" class="slide" alt="Birthday memory 2">
+          <img src="lalli3.jpg" class="slide" alt="Birthday memory 3">
+          <img src="lalli4.jpg" class="slide" alt="Birthday memory 4">
+          <img src="lalli5.jpg" class="slide" alt="Birthday memory 5">
+        </div>
+
+        <button class="nav next" onclick="nextSlide()" aria-label="Next photo">❯</button>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+
+    <div class="message glass-card">
+      <span class="eyebrow">A Note For You</span>
+      <p id="typingText"></p>
+      <span class="typing-cursor" aria-hidden="true"></span>
+    </div>
+
+    <button class="surpriseBtn" onclick="showWish()">Open The Next Surprise 🎁</button>
+  </section>
+</main>
+
+<section id="videoOverlay">
+  <div class="overlay-backdrop"></div>
+  <div class="overlay-card glass-card">
+    <span class="eyebrow">Final Tease</span>
+    <h2 class="videoText">Happy Birthday Dear Muski 🎂</h2>
+
+    <div class="videoWrapper">
+      <div class="rotateRing"></div>
+      <div class="videoSlider">
+        <img src="lalli.jpg" class="vSlide active" alt="Celebration memory 1">
+        <img src="lalli2.jpg" class="vSlide" alt="Celebration memory 2">
+        <img src="lalli3.jpg" class="vSlide" alt="Celebration memory 3">
+        <img src="lalli4.jpg" class="vSlide" alt="Celebration memory 4">
+        <img src="lalli5.jpg" class="vSlide" alt="Celebration memory 5">
+      </div>
+    </div>
+
+    <p class="overlay-note">One more beautifully wrapped page is waiting for you.</p>
+    <a class="next-link" href="newyear2.html">💖🎀 Click Here For The Grand Birthday Page 💖🎀</a>
+  </div>
+</section>
+
+<script src="newyear.js"></script>
+</body>
+</html>
